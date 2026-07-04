@@ -4,7 +4,7 @@
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
-A curated registry of resources for **NVIDIA Base Command Manager (BCM)** — the standard for provisioning, managing, and monitoring HPC and AI clusters at scale.
+A curated registry of resources for **NVIDIA Base Command Manager (BCM)** — the standard for provisioning, managing, and monitoring HPC and AI clusters at scale, including the Base View web console.
 
 The goal is to be the definitive place to discover and install resources that help administrators and users deploy, operate, and optimize BCM clusters: from cmsh provisioning and workload managers to GPU configuration, Kubernetes, Jupyter, Spark, monitoring, and support.
 
@@ -35,13 +35,15 @@ The goal is to be the definitive place to discover and install resources that he
 
 Core product documentation, manuals, release notes, and training for NVIDIA Base Command Manager.
 
-- **[NVIDIA Base Command Manager](https://www.nvidia.com/en-us/data-center/base-command-manager/)** `Official` — Product home for BCM, the HPC and AI cluster management platform.
+- **[NVIDIA Base Command Manager](https://www.nvidia.com/en-us/data-center/base-command-manager/)** `Official` — Product home for BCM, the HPC and AI cluster management platform, including Base View.
 - **[NVIDIA Base Command Manager Documentation](https://docs.nvidia.com/base-command-manager/index.html)** `Official` — Docs hub with manuals for BCM 10 and 11, release notes, and deployment guides.
 - **[Base Command Manager 11 Administrator Manual](https://docs.nvidia.com/base-command-manager/manuals/11/admin-manual.pdf)** `Official` — Comprehensive administrator reference for installing, configuring, and managing BCM clusters.
 - **[Base Command Manager 11 Installation Manual](https://docs.nvidia.com/base-command-manager/manuals/11/installation-manual.pdf)** `Official` — Step-by-step installation and quickstart guide for bare-metal BCM clusters.
 - **[Base Command Manager 11 User Manual](https://docs.nvidia.com/base-command-manager/manuals/11/user-manual.pdf)** `Official` — End-user guide covering modules, MPI, Slurm, PBS, and job submission.
 - **[Base Command Manager 11 Developer Manual](https://docs.nvidia.com/base-command-manager/manuals/11/developer-manual.pdf)** `Official` — Python API, monitoring data producers, and CMDaemon REST API reference.
 - **[Base Command Manager 10 Release Notes](https://docs.nvidia.com/base-command-manager/bcm-10-release-notes/)** `Official` — Release notes for the BCM 10 major release line.
+- **[NVIDIA Base Command Manager 11 Release Notes](https://docs.nvidia.com/base-command-manager/bcm-11-release-notes/overview.html)** `Official` — Release notes and lifecycle information for the current BCM 11 major line.
+- **[BCM 11.33.0 Release Notes](https://docs.nvidia.com/base-command-manager/bcm-11-release-notes/bcm11-33-0.html)** `Official` — Latest BCM 11 release (May 2026) adding BaseOS 7.5.0, Kgateway/Gateway API, Harbor v2.14, Run:ai via cm-runai-setup, Slurm 25.11.
 - **[Base Command Manager Training](https://www.nvidia.com/en-us/data-center/base-command-manager/)** `Official` — NVIDIA training and certification resources for cluster administrators.
 
 ---
@@ -124,7 +126,10 @@ Resources for Docker, Kubernetes, Cluster API, GPU Operator, and Spark on BCM.
   - Run: `cm-kubernetes-setup` on the head node.
 - **[Cluster API in BCM](https://docs.nvidia.com/base-command-manager/bcm-10-release-notes/)** `Official` — Declarative Kubernetes cluster provisioning with `cm-kubernetes-capi-setup`.
 - **[NVIDIA GPU Operator on BCM Kubernetes](https://docs.nvidia.com/dgx-basepod/deployment-guide-dgx-basepod/latest/kube-deploy.html)** `Official` — Deploy the GPU Operator during `cm-kubernetes-setup`.
-- **[Run:ai on Base Command Manager](https://run-ai-docs.nvidia.com/self-hosted/2.22/getting-started/installation/bcm-install/deployment)** `Official` — Install NVIDIA Run:ai on a BCM-managed Kubernetes cluster.
+- **[Run:ai on Base Command Manager](https://docs.nvidia.com/base-command-manager/bcm-11-release-notes/bcm11-33-0.html)** `Official` — BCM 11.33+ uses `cm-runai-setup` to deploy and configure Run:ai on a BCM-managed Kubernetes cluster. The legacy 2.22 BCM install path is superseded.
+- **[Slinky Slurm Operator](https://github.com/SlinkyProject/slurm-operator)** `Community` — Kubernetes operator for full Slurm lifecycle, used in large GPU clusters.
+- **[NVIDIA KAI Scheduler](https://github.com/kai-scheduler/KAI-Scheduler)** `Community` — CNCF Sandbox Kubernetes-native GPU scheduler underpinning Run:ai.
+- **[NVIDIA AI Cluster Runtime (AICR)](https://github.com/NVIDIA/aicr)** `Community` — Validated, version-locked Kubernetes recipes for GPU clusters (alpha).
 - **[Spark on Kubernetes in BCM](https://docs.nvidia.com/base-command-manager/manuals/11/containerization-manual.pdf)** `Official` — Kubernetes Spark Operator and Spark-based Jupyter kernels on BCM.
 
 ---
